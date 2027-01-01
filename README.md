@@ -1,120 +1,143 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Emmanuel%20Oyewale%20Oyediran&fontSize=38&fontColor=ffffff&fontAlignY=38" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Emmanuel%20Oyewale&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Backend%20by%20trade.%20Builder%20by%20habit.&descAlignY=60&descSize=18" alt="Emmanuel Oyewale banner" />
 </p>
 
-<h3 align="center">Software Engineer · Java, JavaScript &amp; Python </h3>
+<h3 align="center">Backend &amp; Full Stack Software Engineer · Java, Spring Boot, Python, TypeScript &amp; React</h3>
 
 <p align="center">
+  🌐 <a href="https://emmanuel-oyewale-portfolio.vercel.app/">Portfolio</a> &nbsp;|&nbsp;
   📍 Lagos, Nigeria &nbsp;|&nbsp;
-  ✉️ <a href="mailto:diranoye2020@gmail.com">diranoye2020@gmail.com</a> &nbsp;|&nbsp;
-  💻 <a href="https://github.com/EmmanuelTheOneDev">GitHub</a> &nbsp;|&nbsp;
+  ✉️ <a href="mailto:diranoye2020@gmail.com">Email</a> &nbsp;|&nbsp;
+  💬 <a href="https://wa.me/2347077507446">WhatsApp</a> &nbsp;|&nbsp;
   🔗 <a href="https://www.linkedin.com/in/emmanuel-oyediran/">LinkedIn</a> &nbsp;|&nbsp;
   🐦 <a href="https://twitter.com/sega_dudu">X</a> &nbsp;|&nbsp;
-  📄 <a href="https://github.com/EmmanuelTheOneDev/EmmanuelTheOneDev/blob/main/Emmanuel_Oyewale_CV.pdf">Download CV</a>
+  📄 <a href="https://github.com/EmmanuelTheOneDev/EmmanuelTheOneDev/blob/main/Emmanuel_Oyewale_CV_Turing.pdf">Download CV</a>
 </p>
 
 ---
 
-## Professional Summary
+## About Me
 
-Software engineer focused on backend development with **Java** and **Python**. I design layered applications, back them with extensive **JUnit 5** and **pytest** suites, and validate inputs and failure paths before any state changes. My largest Java project has 350 passing tests. My foundation is object-oriented design, data structures and test-driven development. I debug methodically, I write the test that exposes a bug before I fix it, and I keep my repositories public so my commit history shows how I work.
+I build the whole product, not just one layer of it: **Java / Spring Boot APIs** and relational data underneath, **React / Next.js** interfaces people touch on top—and I prove it works with automated tests.
 
-Now building production-style services with **Spring Boot**, **REST APIs** and **databases** (MongoDB and MySQL), and looking for a junior backend role on a team that values clean code and code review.
-
----
-
-## Technical Skills
-
-| | |
-|---|---|
-| **Languages** | Java, Python, JavaScript, SQL, HTML5/CSS3 |
-| **Backend** | Spring Boot (REST controllers, services, repositories, DTOs, global exception handling), layered architecture |
-| **Databases** | MongoDB ([MealPlanner](https://github.com/EmmanuelTheOneDev/MealPlanner)), MySQL |
-| **Data Analysis** | SQL queries in MySQL ([MySQL repo](https://github.com/EmmanuelTheOneDev/MySQL)), interpreting query results, Power BI (dashboards and reports, learning) |
-| **Testing** | JUnit 5, pytest, unittest, test-driven development, edge-case and failure-path tests |
-| **Fundamentals** | OOP, enums, exceptions, Big O, hand-built ArrayList, LinkedList, Stack, Queue, Set and Map |
-| **Tools** | Git, GitHub, IntelliJ IDEA, VS Code, Maven |
-
-[![Skills](https://skillicons.dev/icons?i=java,spring,python,js,html,css,mysql,mongodb,git,github,idea,vscode)](https://skillicons.dev)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+- 🎓 Software Engineering Trainee at **SemiColon Africa** (Lagos, Nigeria)
+- 🚀 **4 live products shipped** on the web for real businesses and users
+- 🧪 **200+ automated tests** across projects (including **350 passing tests** in `Ticketing_Traffic_App`) with **85%+ code coverage**
+- 🧱 Engineering principles: **TDD, Clean Code, SOLID**, layered architecture, and failure-path validation before state mutation
+- 💼 Open to **backend and full stack roles** (remote & onsite), collaborations, and interesting product work
 
 ---
 
-## Projects
+## Shipped Products (Live on the Web)
+
+### 📅 Schedulo — Full Stack Appointment Booking Platform
+`React` · `Spring Boot` · `Java` · `REST API` · `AI Intake`
+
+A Calendly-style appointment booking platform. Customers find a provider by slug, pick a real open slot, and book—complete with an AI intake chat that builds a short brief, backed by a Spring Boot REST API.
+
+🔗 [Live Site](https://schedulo-frontend-2k7j.vercel.app/) · [Frontend Repo](https://github.com/EmmanuelTheOneDev/Schedulo-Frontend) · [Backend Repo](https://github.com/EmmanuelTheOneDev/Schedulo)
+
+---
+
+### ✨ AMAGIFTY — Brand & Web Experience
+`Next.js` · `TypeScript` · `WebGL` · `Motion` · `WhatsApp Flow`
+
+A cinematic luxury website for a visuals and events brand featuring an immersive 3D experience mode, editorial layouts, and a structured WhatsApp booking flow.
+
+🔗 [Live Site](https://amagifty-web.vercel.app/) · [Source](https://github.com/EmmanuelTheOneDev/AMAGIFTY-Web)
+
+---
+
+### 🍽️ TONLAR — Catering & Events Business Website
+`Next.js` · `TypeScript` · `Tailwind CSS` · `Editorial UI` · `WhatsApp Flow`
+
+An editorial fine-dining website for a catering and A-to-Z events business with 25+ years of craft, featuring an exploded event layer interaction, service accordion, and structured WhatsApp consultation flow.
+
+🔗 [Live Site](https://tonlar-website.vercel.app/) · [Source](https://github.com/EmmanuelTheOneDev/TonlarWebsite)
+
+---
+
+### 📱 Anonymous — Phones, Gadgets & Repairs Showroom
+`Next.js` · `TypeScript` · `Three.js` · `Supabase` · `Zod`
+
+A tactile commerce showroom covering buying, swapping, sourcing, and repairs—with a service-first layout, 3D hero, and validated request forms persisted to Supabase before handing off to WhatsApp.
+
+🔗 [Live Site](https://main-theta-six.vercel.app/) · [Source](https://github.com/EmmanuelTheOneDev/Anonymous-Website)
+
+---
+
+## Core Backend & Engineering Projects
 
 ### 🎫 Traffic Ticketing System — [`Ticketing_Traffic_App`](https://github.com/EmmanuelTheOneDev/Ticketing_Traffic_App)
-`Java` · `JUnit 5` · `Layered architecture`
+`Java` · `JUnit 5` · `Layered Architecture`
 
-- Models officers, offences, vehicles, drivers, tickets, payments and challenges across repositories, services, DTOs and mappers.
-- Validates every input (ticket number, location, offender, vehicle, active officer, active offence) *before* calculating a fee or saving, and applies escalating fines to repeat offenders.
+- Models officers, offences, vehicles, drivers, tickets, payments, and challenges across repositories, services, DTOs, and mappers.
+- Validates every input (ticket number, location, offender, vehicle, active officer, active offence) *before* calculating fees or saving, and applies escalating fines to repeat offenders.
 - **350 tests, all passing.**
 
-### 🏦 Multi-Bank Account and ATM System — [`Accounts_V2`](https://github.com/EmmanuelTheOneDev/Accounts_V2)
-`Java` · `JUnit 5` · `NUBAN validation`
+### 🏦 Multi-Bank Account & ATM System — [`Accounts_V2`](https://github.com/EmmanuelTheOneDev/Accounts_V2)
+`Java` · `JUnit 5` · `NUBAN Validation`
 
-- Banks, accounts, ATM flows and inter-bank transfers, with account numbers checked using the NUBAN checksum.
-- **Bug found and fixed:** a transfer to a non-existent account used to take the money from the sender first. The receiver is now validated before any withdrawal, and tests assert that balances are unchanged on every failure path (ghost receiver, wrong password, insufficient balance, negative amount, wrong-bank sender).
+- Banks, accounts, ATM flows, and inter-bank transfers, with account numbers verified using the NUBAN checksum.
+- **Bug found and fixed:** receiver accounts are validated before any withdrawal, with tests asserting unchanged balances on every failure path (ghost receiver, wrong PIN/password, insufficient balance, negative amount, wrong-bank sender).
 
-### 🍽️ Meal Planner — [`MealPlanner`](https://github.com/EmmanuelTheOneDev/MealPlanner)
+### 🥗 Meal Planner — [`MealPlanner`](https://github.com/EmmanuelTheOneDev/MealPlanner)
 `Python` · `pytest` · `MongoDB`
 
-- Service, repository and DTO layers over a MongoDB repository, with custom exceptions and a daily calorie summary.
+- Service, repository, and DTO layers over MongoDB, with custom exceptions and a daily calorie summary.
 
-### 🧩 Data Structures From Scratch — [`My-Projects`](https://github.com/EmmanuelTheOneDev/My-Projects)
-`Java` · `JUnit 5`
+### 🧩 Data Structures From Scratch — [`My-Projects`](https://github.com/EmmanuelTheOneDev/My-Projects) & [`My-Python-Projects`](https://github.com/EmmanuelTheOneDev/My-Python-Projects)
+`Java` · `Python` · `JUnit 5`
 
-- Also see [`My-Python-Projects`](https://github.com/EmmanuelTheOneDev/My-Python-Projects) for my Python work.
-- Implemented my own Stack, Queue, LinkedList, ArrayList, Set and Map (including hash-based indexing and collision handling), plus LeetCode-style problems.
+- Hand-built `ArrayList`, `LinkedList`, `Stack`, `Queue`, `Set`, and `Map` (including hash-based indexing and collision handling), plus algorithmic problem solving.
 
-### 📅 Schedulo *(private, in progress)*
-`Java` · `Spring Boot`
+---
 
-- Authentication module with registration and login, DTOs, custom exceptions, a global exception handler and service tests.
+## Toolkit
 
-### 🪝 Desk Hanger *(in progress)*
+| Area | Technologies & Practices |
+|---|---|
+| **Backend & APIs** | Java, Spring Boot, Spring Data JPA, RESTful APIs, Node.js, Express, Maven, Swagger / OpenAPI |
+| **Languages & Data** | Java, Python, JavaScript (ES6+), TypeScript, SQL, PostgreSQL, MySQL, MongoDB, Supabase, Schema Design, Query Optimization |
+| **Testing & QA** | TDD, JUnit 5, Mockito, AssertJ, PyTest, Integration Testing, Postman |
+| **Frontend & Web** | React, Next.js, TypeScript, Tailwind CSS, Three.js / WebGL, HTML5, CSS3, Responsive Design |
+| **Engineering Practice** | SOLID, Design Patterns, Clean Architecture, Git, Feature Branching, Agile, Code Reviews |
 
-- Currently being built. Details and repository link to be added.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,js,ts,react,nextjs,tailwind,nodejs,express,postgres,mysql,mongodb,supabase,threejs,git,github,postman,idea,vscode" alt="Technical skills icons" />
+</p>
 
 ---
 
 ## Engineering Log: Mistakes I Found and Fixed
 
-I keep a record of the bugs I've hit, because that is where most of my learning has come from.
+I keep a record of bugs I've hit, because that is where most of my learning has come from.
 
 | Bug | Cause | Fix |
 |---|---|---|
-| Money lost in a transfer to a missing account | Withdraw ran before the receiver was validated | Validate everything first, then act; tests check balances on failure |
+| Money lost in a transfer to a missing account | Withdraw ran before the receiver was validated | Validate everything first, then act; tests assert balances on failure |
 | `ConcurrentModificationException` | Removing from a list inside a for-each loop | Use an iterator or `removeIf` |
-| Duplicate IDs after deleting a record | ID was `list.size() + 1` | Use a counter that never goes down |
+| Duplicate IDs after deleting a record | ID was `list.size() + 1` | Use a monotonic counter that never decrements |
 | Negative array index in my own Map | `hashCode() % length` can be negative | Use `Math.floorMod` |
-
----
-
-## Currently Working On
-
-- Connecting databases to Spring Boot applications
-- Data analysis: SQL queries and Power BI reports
-- Securing Schedulo with password hashing (BCrypt)
-- JavaScript and the DOM, to connect front-end pages to my APIs
-- Smart contracts with Solidity (just starting)
 
 ---
 
 ## Education
 
-**Software Engineering — SemiColon Africa**, Lagos, Nigeria 
+**Diploma in Software Engineering — SemiColon Africa**, Lagos, Nigeria
 
 ---
 
 ## Let's Connect
 
-I'm open to internship, graduate and junior backend roles (Java, Spring Boot, Python, JavaScript).
+Have something worth building? I'm open to backend and full stack roles, collaborations, and interesting product work.
 
 <p align="center">
+  <a href="https://emmanuel-oyewale-portfolio.vercel.app/">Portfolio</a> ·
+  <a href="https://wa.me/2347077507446">WhatsApp</a> ·
   <a href="mailto:diranoye2020@gmail.com">Email</a> ·
-  <a href="https://github.com/EmmanuelTheOneDev">GitHub</a> ·
-  <a href="https://github.com/EmmanuelTheOneDev/EmmanuelTheOneDev/blob/main/Emmanuel_Oyewale_CV.pdf">CV</a> ·
+  <a href="https://github.com/EmmanuelTheOneDev/EmmanuelTheOneDev/blob/main/Emmanuel_Oyewale_CV_Turing.pdf">CV</a> ·
   <a href="https://www.linkedin.com/in/emmanuel-oyediran/">LinkedIn</a> ·
   <a href="https://twitter.com/sega_dudu">X</a>
 </p>
