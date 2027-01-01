@@ -19,7 +19,7 @@
 
 ## About Me
 
-I build the whole product, not just one layer of it: **Java / Spring Boot APIs** and relational data underneath, **React / Next.js** interfaces people touch on top—and I prove it works with automated tests.
+I build the whole product, not just one layer of it: **Java / Spring Boot APIs** and relational data underneath, **React / Next.js** interfaces people touch on top and I prove it works with automated tests.
 
 - 🎓 Software Engineering Trainee at **SemiColon Africa** (Lagos, Nigeria)
 - 🚀 **4 live products shipped** on the web for real businesses and users
